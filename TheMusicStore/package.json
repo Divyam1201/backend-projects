@@ -1,0 +1,23 @@
+{
+  "name": "themusicstore",
+  "version": "1.0.0",
+  "description": "a place for selling the top hits",
+  "license": "ISC",
+  "author": "Divyam1201",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "nodemon": "^3.1.14"
+  }
+}

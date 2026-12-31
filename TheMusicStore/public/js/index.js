@@ -1,0 +1,1 @@
+const fetchAllProducts= fetch('api/products')
